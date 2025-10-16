@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>APK Safety Checker — Simple</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width:800px; margin:2rem auto; padding:1rem; line-height:1.5; }
+    input, button { font-size:1rem; padding:.5rem; }
+    .output { background:#f7f7f7; padding:1rem; border-radius:6px; margin-top:1rem; }
+    footer { margin-top:2rem; font-size:.9rem; color:#555; }
+    .small { font-size:.9rem; color:#333; }
+  </style>
+</head>
+<body>
+  <h1>APK Safety Checker (Simple)</h1>
+  <p class="small">Upload an APK file — the tool shows file size and SHA-256 / SHA-1 hashes in your browser.</p>
+
+  <label for="apk">Choose APK file:</label><br>
+  <input id="apk" type="file" accept=".apk,application/vnd.android.package-archive"><br><br>
+
+  <button id="checkBtn">Check APK</button>
+
+  <div id="result" class="output" style="display:none;">
+    <p><strong>File name:</strong> <span id="fname"></span></p>
+    <p><strong>File size:</strong> <span id="fsize"></span></p>
+    <p><strong>SHA-256:</strong> <code id="sha256"></code></p>
+    <p><strong>SHA-1:</strong> <code id="sha1"></code></p>
+    <p id="tips"></p>
+  </div>
+
+  <p class="small">Note: this tool runs in your browser. Files are not uploaded to any server.</p>
+
+  <footer>
+    <p>Full guide & tips: <a href="https://subwaysurfersapks.com/secure-apk-install/" target="_blank" rel="noopener">How to install APKs safely</a></p>
+    <small>Created by Mehmood-Ul-hassan — for safety and learning.</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
